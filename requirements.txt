@@ -1,0 +1,5 @@
+streamlit
+ChatOpenAI
+yfinance
+scikit-learn
+
